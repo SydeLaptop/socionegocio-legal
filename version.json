@@ -1,14 +1,14 @@
 {
   "disponible": true,
   "version": "1.0.0",
-  "compilacion": 24,
-  "fecha": "1 de diciembre de 2026",
+  "compilacion": 25,
+  "fecha": "2 de diciembre de 2026",
   "tamano_mb": 65.8,
-  "sha256": "754b33aef954a72915ccdd380c453f3b881d400d299208da46c9888acb03e7fd",
+  "sha256": "bcda7742e03b6aca74edb9df0c355c4dba891fed0993bd56ebbbc66bfed48619",
   "android_minimo": "7.0",
   "url_descarga": "https://github.com/SydeLaptop/socionegocio-legal/releases/latest/download/SocioNegocio.apk",
   "notas": [
-    "En la pantalla de inicio verás una nueva tarjeta del Mapa: muy pronto podrás encontrar negocios cerca de ti.",
-    "La tarjeta cambia de aspecto entre el día y la noche, para que se vea bien a cualquier hora."
+    "La pantalla de bienvenida se ve ahora más equilibrada: el eslogan de SocioNegocio quedó al final de la pantalla, bien asentado en la parte de abajo.",
+    "Es un pequeño ajuste de presentación para que tu primera impresión de la app sea más cuidada y profesional."
   ]
 }
