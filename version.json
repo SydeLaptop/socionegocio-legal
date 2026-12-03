@@ -1,14 +1,14 @@
 {
   "disponible": true,
   "version": "1.0.0",
-  "compilacion": 25,
-  "fecha": "2 de diciembre de 2026",
+  "compilacion": 26,
+  "fecha": "3 de diciembre de 2026",
   "tamano_mb": 65.8,
-  "sha256": "bcda7742e03b6aca74edb9df0c355c4dba891fed0993bd56ebbbc66bfed48619",
+  "sha256": "1be43383634e9c87e605948fe1806ca1c274f5f7405e6f2191ab8b0f3821df66",
   "android_minimo": "7.0",
   "url_descarga": "https://github.com/SydeLaptop/socionegocio-legal/releases/latest/download/SocioNegocio.apk",
   "notas": [
-    "La pantalla de bienvenida se ve ahora más equilibrada: el eslogan de SocioNegocio quedó al final de la pantalla, bien asentado en la parte de abajo.",
-    "Es un pequeño ajuste de presentación para que tu primera impresión de la app sea más cuidada y profesional."
+    "Reforzamos la seguridad de tu cuenta: abrir un enlace extraño ya no puede cambiar la sesión con la que estás conectado.",
+    "Protegemos mejor tu privacidad: la app ya no deja el enlace de verificación en sus registros internos."
   ]
 }
