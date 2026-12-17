@@ -1,16 +1,14 @@
 {
   "disponible": true,
   "version": "1.0.0",
-  "compilacion": 27,
-  "fecha": "15 de diciembre de 2026",
+  "compilacion": 28,
+  "fecha": "16 de diciembre de 2026",
   "tamano_mb": 66.9,
-  "sha256": "397a24d49782221abf40445dba9313411ff8b60095366cce06223b14eb170d0a",
+  "sha256": "bcf760e8c5cba41db06dab495fc61fbe254746248ec23d9db457d9b82b735424",
   "android_minimo": "7.0",
   "url_descarga": "https://github.com/SydeLaptop/socionegocio-legal/releases/latest/download/SocioNegocio.apk",
   "notas": [
-    "Tu primer negocio ahora se prueba gratis durante 10 días. Después puedes renovarlo por 30 días o por todo un año, y con el plan anual ahorras 2000 CUP.",
-    "En Mis Negocios verás cuánto le queda a cada negocio y podrás renovarlo en un momento. Los días nuevos se suman al final de los que ya tienes.",
-    "Te avisaremos antes de que un negocio venza. Si se vence, tienes 30 días para reactivarlo pagando.",
-    "Al registrar un negocio adicional ya puedes elegir cuántos días quieres pagar."
+    "Ahora el teléfono de contacto de cada negocio se ve en su perfil. Toca el número para llamar, escribir por WhatsApp o copiarlo.",
+    "Al registrar o editar tu negocio, el campo de teléfono te recuerda que se muestra en tu perfil."
   ]
 }
