@@ -1,14 +1,14 @@
 {
   "disponible": true,
   "version": "1.0.0",
-  "compilacion": 28,
-  "fecha": "16 de diciembre de 2026",
+  "compilacion": 29,
+  "fecha": "17 de diciembre de 2026",
   "tamano_mb": 66.9,
-  "sha256": "bcf760e8c5cba41db06dab495fc61fbe254746248ec23d9db457d9b82b735424",
+  "sha256": "755eca0c9582128aaa85cd4ccf4fd7d27c79399f8e008af9f25ca0a9425fd8f5",
   "android_minimo": "7.0",
   "url_descarga": "https://github.com/SydeLaptop/socionegocio-legal/releases/latest/download/SocioNegocio.apk",
   "notas": [
-    "Ahora el teléfono de contacto de cada negocio se ve en su perfil. Toca el número para llamar, escribir por WhatsApp o copiarlo.",
-    "Al registrar o editar tu negocio, el campo de teléfono te recuerda que se muestra en tu perfil."
+    "Ahora ves cuántos días le quedan a cada publicación impulsada tuya: en tu perfil, en el menú de tres puntitos del Feed y en la propia publicación.",
+    "Esa información la ves solo tú. Para el resto de las personas, la publicación impulsada se muestra igual que siempre."
   ]
 }
