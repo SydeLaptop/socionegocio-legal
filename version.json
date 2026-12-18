@@ -1,14 +1,16 @@
 {
   "disponible": true,
   "version": "1.0.0",
-  "compilacion": 29,
-  "fecha": "17 de diciembre de 2026",
-  "tamano_mb": 66.9,
-  "sha256": "755eca0c9582128aaa85cd4ccf4fd7d27c79399f8e008af9f25ca0a9425fd8f5",
+  "compilacion": 30,
+  "fecha": "18 de diciembre de 2026",
+  "tamano_mb": 67.0,
+  "sha256": "2b33378217428a0cd5e335600f8f76b669f258ba8846bec4ef3b172d04ea607e",
   "android_minimo": "7.0",
   "url_descarga": "https://github.com/SydeLaptop/socionegocio-legal/releases/latest/download/SocioNegocio.apk",
   "notas": [
-    "Ahora ves cuántos días le quedan a cada publicación impulsada tuya: en tu perfil, en el menú de tres puntitos del Feed y en la propia publicación.",
-    "Esa información la ves solo tú. Para el resto de las personas, la publicación impulsada se muestra igual que siempre."
+    "Los enlaces que aparecen en el texto de una Novedad ahora se pueden tocar: te llevan directamente a su destino en tu navegador.",
+    "Si tu teléfono no logra abrir el enlace, lo copiamos para que lo pegues donde quieras.",
+    "Ahora, entres por donde entres para registrar un negocio, primero ves el aviso con los días gratis y los precios de renovación y de los negocios adicionales.",
+    "En el perfil de tu negocio ves hasta cuándo está vigente y cuántos días le quedan. Esa información la ves solo tú."
   ]
 }
