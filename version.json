@@ -1,11 +1,15 @@
 {
-  "disponible": false,
+  "disponible": true,
   "version": "1.0.0",
-  "compilacion": 31,
-  "fecha": "20 de diciembre de 2026",
+  "compilacion": 33,
+  "fecha": "26 de diciembre de 2026",
   "tamano_mb": 67.0,
-  "sha256": "c5ac561fce583b75b370fd6ed473d11f32e58f544c75a02875a6cebfed3464f8",
+  "sha256": "80d3ab7dff0899af1196b9b9d0a73ec11a71c96bcb8ac61fd720630bf9d8e431",
   "android_minimo": "7.0",
   "url_descarga": "https://github.com/SydeLaptop/socionegocio-legal/releases/latest/download/SocioNegocio.apk",
-  "notas": []
+  "notas": [
+    "En el perfil de un negocio, las miniaturas de las publicaciones ahora se ven completas, con la misma forma que en el Feed y sin recortar los lados.",
+    "Si eres el dueño, cuántos días faltan para que una publicación se elimine ahora lo ves al abrirla, junto con los días que le quedan al impulso.",
+    "Los días que faltan se cuentan completos: una publicación nueva con 10 días de vida ahora dice 10 días y no 9."
+  ]
 }
